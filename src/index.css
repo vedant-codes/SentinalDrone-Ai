@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#0c0c0d;color:#e4e4e7;font-family:Inter,sans-serif}
+.card{@apply bg-[#141416] border border-[#26262a] rounded-lg p-4}
+.in{@apply bg-[#0c0c0d] border border-[#26262a] rounded px-2 py-1 text-sm}
+.btn{@apply border border-[#26262a] rounded px-3 py-1 text-sm hover:border-[#17c97c]}
+h2{@apply font-semibold mb-2}
+.hud{@apply absolute rounded-lg px-2 py-1 font-mono text-xs backdrop-blur-md bg-[#141416]/85 pointer-events-none}
+.shimmer{background:linear-gradient(90deg,#141416,#26262a,#141416);background-size:200% 100%;animation:sh 1.2s linear infinite}@keyframes sh{to{background-position:-200% 0}}
